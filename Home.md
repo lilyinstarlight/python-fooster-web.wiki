@@ -3,7 +3,7 @@ web.py is a small, threaded Python web server designed around creating RESTful i
 ### Using web.py
 * [Getting Started](Getting_Started)
 * [Using SSL](Using_SSL)
-* [Documentation](Documentation)
+* [Reference](Reference)
 * [Examples](Examples)
 
 ### Extras
