@@ -16,8 +16,8 @@ Handlers
 Handlers are Python objects that implement HTTP methods by `do_*` member methods. The methods return a status code and content that can be one of string, bytes, or I/O. Access to request information and captured regular expression groups are available via member variables. Additionally, response information can be set via member variables. For example, a handler could implement `do_get` and `do_put` methods to a resource that can retrieve and change a resource via the `GET` and `PUT` HTTP methods.
 
 
-Hello World
------------
+Example: Hello World
+--------------------
 
 ```python
 import web
@@ -47,8 +47,8 @@ Request
 TODO: Request
 
 
-Simple Key-Value Data Store
----------------------------
+Example: Simple Key-Value Data Store
+------------------------------------
 
 ```python
 import web
@@ -94,3 +94,11 @@ Headers
 -------
 
 TODO: Headers
+
+
+Example: TODO (could use Referer and Location headers)
+-----------------------------
+
+```python
+# TODO
+```
