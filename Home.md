@@ -13,4 +13,4 @@ web.py is a small, threaded Python web server designed around creating RESTful i
 * [json - JSON mixin that automatically loads a JSON request body and dumps a JSON response](json)
 
 ### Notes
-* [Deviations from the RFC](Deviations)
+* [Deviations from the RFC](Deviations-from-the-RFC)
