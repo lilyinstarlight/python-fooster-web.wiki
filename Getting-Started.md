@@ -13,7 +13,7 @@ Routes are standard Python regular expressions that are matched against HTTP res
 Handlers
 --------
 
-Handlers are Python objects that implement HTTP methods by `do_*` member methods. The methods return a status code and content that can be one of string, bytes, or I/O. Access to request information and captured regular expression groups are available via member variables. Additionally, response information can be set via member variables. For example, a handler could implement `do_get` and `do_put` methods to a resource that can retrieve and change a resource via the `GET` and `PUT` HTTP methods.
+Handlers are Python objects that implement HTTP methods by `do_*` member methods. The methods return a status code and content that can be one of string, bytes, or I/O. Access to captured regular expression groups is available via the `groups` member variable. Additionally, request and response information can be read and set via member variables. For example, a handler could implement `do_get` and `do_put` methods to a resource that can retrieve and change a resource via the `GET` and `PUT` HTTP methods.
 
 
 Example: Hello World
