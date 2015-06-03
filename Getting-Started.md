@@ -102,3 +102,9 @@ Example: TODO (could use Referer and Location headers)
 ```python
 # TODO
 ```
+
+
+Beyond
+------
+
+TODO: mention error handlers, custom status messages, and extensions
