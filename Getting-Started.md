@@ -44,7 +44,7 @@ An instance of `web.HTTPError` can be raised at any time and it will be handled 
 Request
 -------
 
-TODO: Request
+For each request to the server, a `web.HTTPRequest` is created which handles parsing and storing request data. Within an instance of the `web.HTTPHandler` object, it is available via the `request` member variable. Notable member variables that the `web.HTTPRequest` objects contains are the original HTTP method (`method`), the resource (`resource`), the headers (`headers`), the request body (`body`), and whether the connection should be kept alive (`keepalive`). The `keepalive` member can be changed to indicate to the client that another request should not be made in this connection and indicates to the server to clean-up the connection.
 
 
 Example: Simple Key-Value Data Store
@@ -87,13 +87,13 @@ The above example demonstrates regular expression grouping, multiple HTTP method
 Response
 --------
 
-TODO: Response
+For every `web.HTTPRequest`, there is a `web.HTTPResponse` which handles writing the HTTP response to the client. Within an instance of the `web.HTTPHandler` object, it is available via the `response` member variable. The only notable member variable in `web.HTTPResponse` is the response headers (`headers`).
 
 
 Headers
 -------
 
-TODO: Headers
+Headers are represented by the `web.HTTPHeaders` object, instantiated for each request and response. To set a header, use the `set(key, value)` member method, and to get the value of a header, use the `get(key)` member method. Additionally, headers can be removed by the `remove(key)` member method. Setting and getting headers is case insensitive, but the case is preserved when written to the client. This means that `set('Example', 'Header')` and `set('eXaMpLe', 'header')` set the same header and result in `b'eXaMpLe: header\r\n'` in the HTTP header output. Header keys and values can only be strings (instances of Python's `str`).
 
 
 Example: TODO (could use Referer and Location headers)
