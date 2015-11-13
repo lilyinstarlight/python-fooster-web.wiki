@@ -107,4 +107,4 @@ Example: TODO (could use Referer and Location headers)
 Beyond
 ------
 
-TODO: mention error handlers, custom status messages, and extensions
+In addition to these basic features, web.py can also do things like specify custom error handlers by status code in addition to route handlers, receive status messages directly in the return statement between the status code and response, and utilize extensions which add useful functionality for REST web applications. To learn more, read through the [Reference](/fkmclane/web.py/wiki/Reference) page and through extension pages on the [Home](/fkmclane/web.py/wiki) page.
