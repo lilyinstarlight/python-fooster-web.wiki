@@ -9,8 +9,9 @@ web.py is a small, threaded Python web server designed around creating RESTful i
 ### Extras
 * [file - serving local files with an optional modification interface](file)
 * [fancyindex - rich and styleable directory index designed for web browsers](fancyindex)
+* [page - page handler for templated html pages](page)
 * [auth - authentication mixin with support for basic and key authorization schemes](auth)
-* [json - JSON mixin that automatically loads a JSON request body and dumps a JSON response](json)
+* [json - json mixin that automatically loads a json request body and dumps a json response](json)
 
 ### Notes
 * [Deviations from the RFC](Deviations-from-the-RFC)
