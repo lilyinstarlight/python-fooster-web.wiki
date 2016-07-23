@@ -12,6 +12,7 @@ web.py is a small, threaded Python web server designed around creating RESTful i
 * [page - page handler for templated html pages](page)
 * [auth - authentication mixin with support for basic and key authorization schemes](auth)
 * [json - json mixin that automatically loads a json request body and dumps a json response](json)
+* [form - form mixin that automatically loads a form encoded (multipart or url encoded) request body](form)
 
 ### Notes
 * [Deviations from the RFC](Deviations-from-the-RFC)
