@@ -1,6 +1,6 @@
-web.py is a small, threaded Python web server designed around creating RESTful interfaces.
+fooster-web is a small, process-pooled web server in Python designed around creating RESTful interfaces.
 
-### Using web.py
+### Using fooster-web
 * [Getting Started](Getting-Started)
 * [Using TLS](Using-TLS)
 * [Reference](Reference)
