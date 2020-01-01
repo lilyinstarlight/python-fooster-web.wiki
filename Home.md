@@ -2,7 +2,6 @@ fooster-web is a small, process-pooled web server in Python designed around crea
 
 ### Using fooster-web
 * [Getting Started](Getting-Started)
-* [Using TLS](Using-TLS)
 * [Reference](Reference)
 * [Examples](Examples)
 
